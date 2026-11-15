@@ -1,4 +1,4 @@
-const V = 'athkar-v1';
+const V = 'athkar-v2';
 const SHELL = ['./', 'index.html', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png'];
 const AUDIO = ['audio/madina1.mp3', 'audio/madina2.mp3', 'audio/madina-fajr.mp3', 'audio/makkah.mp3', 'audio/makkah-fajr.mp3',
   'audio/abdulbasit.mp3', 'audio/abdulbasit-fajr.mp3', 'audio/hussary.mp3', 'audio/mishary.mp3'];
