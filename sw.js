@@ -1,5 +1,5 @@
-const V = 'athkar-v3';
-const SHELL = ['./', 'index.html', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png', 'home/evening.jpg', 'home/morning.jpg', 'home/sleep.jpg', 'home/tasbeeh.jpg', 'home/duas.jpg', 'home/after.jpg', 'home/banner.jpg'];
+const V = 'athkar-v4';
+const SHELL = ['./', 'index.html', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png', 'home/evening.jpg', 'home/morning.jpg', 'home/sleep.jpg', 'home/tasbeeh.jpg', 'home/duas.jpg', 'home/after.jpg', 'home/banner.jpg', 'home/n_mosque.png', 'home/n_tasbeeh.png', 'home/n_quran.png', 'home/n_counter.png', 'home/n_settings.png'];
 const AUDIO = ['audio/madina1.mp3', 'audio/madina2.mp3', 'audio/madina-fajr.mp3', 'audio/makkah.mp3', 'audio/makkah-fajr.mp3',
   'audio/abdulbasit.mp3', 'audio/abdulbasit-fajr.mp3', 'audio/hussary.mp3', 'audio/mishary.mp3'];
 

@@ -240,6 +240,20 @@ input[type=range]{accent-color:var(--primary)}
 .qline{position:absolute;left:50%;top:66px;bottom:50%;width:3px;margin-left:-1.5px;border-radius:3px;background:linear-gradient(var(--gold),transparent)}
 .compass.aligned .qline{background:linear-gradient(var(--ok),transparent)}
 .set-card-title{margin:0 0 4px;font-size:17px;color:var(--primary)}
+/* ===== تجاوب مع كل الأجهزة (جوال/تابلت/لابتوب) ===== */
+:root{--w:460px}
+#app{max-width:var(--w);border-inline:2px solid rgba(201,162,77,.35)}
+body{background-color:var(--page);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'%3E%3Cpath d='M32 6l6 14 14-6-6 14 14 6-14 6 6 14-14-6-6 14-6-14-14 6 6-14-14-6 14-6-6-14 14 6z' fill='none' stroke='%23b98a2e' stroke-opacity='.16' stroke-width='1.2'/%3E%3C/svg%3E")}
+#nav{width:min(calc(100% - 16px),calc(var(--w) - 16px))}
+#nav .ico{display:grid;place-items:center;height:38px;font-size:0;opacity:1;filter:none}
+#nav .ico img{height:34px;width:auto;max-width:46px;object-fit:contain;filter:drop-shadow(0 2px 3px rgba(0,0,0,.45))}
+#nav button:not(.active) .ico img{opacity:.92}
+.tile{container-type:inline-size}
+.tile .tl{font-size:19px;font-size:clamp(16px,9.6cqw,30px)}
+@media(min-width:600px){:root{--w:640px}main{padding:22px 24px 130px}.tiles{gap:18px}.hero{padding:26px 30px 22px}.hero-name{font-size:38px}.hero .cd{font-size:54px}.verse-banner p{font-size:clamp(22px,3.6vw,30px)}}
+@media(min-width:1000px){:root{--w:760px}.tiles{gap:22px}}
+@media(max-width:340px){main{padding:12px 10px 120px}.tiles{gap:8px}.tile{border-radius:15px}.pstrip{gap:3px}.pstrip span{font-size:11px}.hero .cd{font-size:34px}.hero-name{font-size:25px}}
+@media(max-height:520px) and (orientation:landscape){main{padding-bottom:100px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 </head>
@@ -422,11 +436,11 @@ input[type=range]{accent-color:var(--primary)}
 </main>
 
 <nav id="nav" aria-label="التنقل الرئيسي">
-  <button data-nav="settings"><span class="ico">⚙️</span><span>الإعدادات</span></button>
-  <button data-nav="times"><span class="ico">🔢</span><span>عداد</span></button>
-  <button data-nav="quran"><span class="ico">📖</span><span>مصحف</span></button>
-  <button data-nav="tasbeeh"><span class="ico">📿</span><span>التسبيح</span></button>
-  <button data-nav="home" class="active"><span class="ico">🕌</span><span>مسجد</span></button>
+  <button data-nav="settings"><span class="ico"><img src="home/n_settings.png" alt="" width="40" height="40"></span><span>الإعدادات</span></button>
+  <button data-nav="times"><span class="ico"><img src="home/n_counter.png" alt="" width="40" height="40"></span><span>عداد</span></button>
+  <button data-nav="quran"><span class="ico"><img src="home/n_quran.png" alt="" width="40" height="40"></span><span>مصحف</span></button>
+  <button data-nav="tasbeeh"><span class="ico"><img src="home/n_tasbeeh.png" alt="" width="40" height="40"></span><span>التسبيح</span></button>
+  <button data-nav="home" class="active"><span class="ico"><img src="home/n_mosque.png" alt="" width="40" height="40"></span><span>مسجد</span></button>
 </nav>
 </div>
 <div id="adhanScreen" hidden role="dialog" aria-modal="true" aria-label="الأذان">
